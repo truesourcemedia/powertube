@@ -138,7 +138,7 @@
     "softUpdate": [
       {
         "id": "soft_update_versions",
-        "enabled": false,
+        "enabled": true,
         "matchMode": "and",
         "targeting": {
           "countries": {
@@ -146,10 +146,9 @@
             "exclude": []
           },
           "platforms": [
-            "android",
-            "ios"
+            "android"
           ],
-          "versions": []
+          "versions": ["<1.4.0"]
         }
       }
     ],
